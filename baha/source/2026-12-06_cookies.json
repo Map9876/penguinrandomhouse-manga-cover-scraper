@@ -1,0 +1,52 @@
+[
+  {
+    "domain": ".gamer.com.tw",
+    "expiry": 1831075046,
+    "httpOnly": false,
+    "name": "_ga_MT7EZECMKQ",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "GS2.1.s1796515046$o1$g0$t1796515046$j60$l0$h0"
+  },
+  {
+    "domain": ".gamer.com.tw",
+    "expiry": 1796515199,
+    "httpOnly": false,
+    "name": "ckBahaAd",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "-------0-----------------"
+  },
+  {
+    "domain": ".gamer.com.tw",
+    "expiry": 1828051044,
+    "httpOnly": true,
+    "name": "cf_clearance",
+    "path": "/",
+    "sameSite": "None",
+    "secure": true,
+    "value": "CqcflSrHNCpPoSOGnO4yWhV8SrUypDoY2mkoZuFqpT77qVeKcJlS5048xgrtpyTAPeWuaV9_9P6QJwZg6sEesH49m5_JbskXdtfnBL7YXGfU2TZluEGBZfCV60l1QAbIiA5rITDMM4L0tlp3Rg_qYdt7HW3YSNKzl7qmQHafaQdJemMrVVI5LBzmCf9ABGwdrwxOLU7hycA36t8XTKecUzmBL6Gc7m0qjfXNch4uw-6snwH2kzfZuVfhFkEPnrBb_4kddPH3EZu-us1So36XVM6G6-CaKkVOphSCkcS_fwIZXd18gAaCNkWZvG9X0K8H3XohTFx8YySmZ0Y2Pmf3PTY76wIXp_dpNaAmZLMebL1FqnMMpOdEg0hBkffXFEuEDHpMrbRMVnpKqgSvZvsBbvDbCKyQEr50sbg-V7kv-RhK"
+  },
+  {
+    "domain": ".gamer.com.tw",
+    "expiry": 1827619046,
+    "httpOnly": false,
+    "name": "ANIME_dark_theme",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "0"
+  },
+  {
+    "domain": ".gamer.com.tw",
+    "expiry": 1831075046,
+    "httpOnly": false,
+    "name": "_ga",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "GA1.1.1585986062.1796515046"
+  }
+]
