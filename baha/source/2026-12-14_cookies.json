@@ -1,0 +1,52 @@
+[
+  {
+    "domain": ".gamer.com.tw",
+    "expiry": 1831793976,
+    "httpOnly": false,
+    "name": "_ga",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "GA1.1.1682385024.1797233976"
+  },
+  {
+    "domain": ".gamer.com.tw",
+    "expiry": 1797292799,
+    "httpOnly": false,
+    "name": "ckBahaAd",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "-------4-----------------"
+  },
+  {
+    "domain": ".gamer.com.tw",
+    "expiry": 1828769974,
+    "httpOnly": true,
+    "name": "cf_clearance",
+    "path": "/",
+    "sameSite": "None",
+    "secure": true,
+    "value": "CrBRIKGpS5lfztHHl1gj3viQ5DTJWFXKQoAi2ENEHbCfaLp5R8WoWHLUPV6yh3q97KMyKprffN6xbrAi9ucbFzGWXk-Z9cCPdSpo9tRFaSyq6PROvKCUrgjSuW1fokVIkAJH00mH1wujJAX1PUzOiWX40w53L1oekdIhvPHM10cvpyPgcbj3a5V8OWXsCB9hZ5nF0l0vQy70AM2AHP5mE2uLnAl_4vsbqNUwt3wjZUMdQAYNgog809FN5il6yL3cCaTL_oeTmSpeSKoMtRWHqOyjWjDwhfvBzKRTm2QWQNYZp1V2y98YSPv8RtxzCQm9YmEinTl1pBY6IhaNXrLU_rYRyFdrXYh5tfVxMiAg11iocGGck78CwRYMQ7M6Ci3Ez-x-PBpARqdBIDap14NGLofBp_5KAh1rLio0LEFbe_h5Iwc7uixEFoEuM2_CqnQUnM5gmhzoHgQ_hWfi5LcKya3CrU01gpAjKFkL_a_gf5B5tV_RGnaoxPwtCoE9saSt_bfM8s08yDZGAtECPHF1nmbXT6Jb8IXXONp4JQ98uW_kki65TOh5OhLkTigVhCvSTstBJIN0mj_dGZ-_CBz7thxlkDuywyGSlM_jU2DOqVbT33TizwMyBAiaHYTzX4nhv0miTS5VILjBLeJgcCiyFUEOI4NlbDavxpxuSyKu0S2B5eiqw5PVwkgbWdhyJFIVvE20uxCKJQ-LZm7_29f9QL1FRgK9p6WMNbesBJIk3dLB7oEJagA0rR7Q2Ccky-PjGej_wAl3bjuN7CM906T2wGH7vKRTuMV6NeelL_EvQt9QjxafLpjDpJhz2KaQuLeYrquZDkG-Sz3w9b6aGwHNV3f_qhC_UxVSrQC5uOEjus9H0yaNwS8bnFwE2wcfJzoY7cheOM4_M1VomzylQIMffwvavnRI8Ykp1CztidDLiuWQ_d-oiJwN8CU2_uD6CsBukzkHVonllZSF4nxfefBTSPUpa2zyCJkrqKIxHqg-sQzAv8U4lri1uahoucbvlUbBJtCZuxEM4PRuRPhzAFOeXUgFL-lnqBsh1lkKoHED2rAFnZUSV3INGzUYYROt_AVPbinnvj_0XEsFeYZdCAqYGvCpgweuw-6eOMDgNauQIHOI2-rH4Xu-M9hO8PlMUj8YZssf9K7YuWcNeIHhkcGq_YkGLi4Y6ld1_Qw2MVbCaOusOX0jflpvhuCjZIPUVPKE"
+  },
+  {
+    "domain": ".gamer.com.tw",
+    "expiry": 1828337976,
+    "httpOnly": false,
+    "name": "ANIME_dark_theme",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "0"
+  },
+  {
+    "domain": ".gamer.com.tw",
+    "expiry": 1831793976,
+    "httpOnly": false,
+    "name": "_ga_MT7EZECMKQ",
+    "path": "/",
+    "sameSite": "Lax",
+    "secure": false,
+    "value": "GS2.1.s1797233976$o1$g0$t1797233976$j60$l0$h0"
+  }
+]
